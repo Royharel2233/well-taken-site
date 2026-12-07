@@ -74,12 +74,11 @@
 
 .hint-stack { position: absolute; z-index: 4; top: 100cqw; left: 0; right: 0; height: 12cqw; display: grid; place-items: center; }
 .hint { position: absolute; padding: 2.8cqw 5.8cqw; border-radius: 999px; background: color-mix(in oklab, var(--ui-black) 72%, transparent); color: var(--ui-white); font: 600 5.2cqw/1 var(--font-body); white-space: nowrap; opacity: 0; animation: hint 12s var(--ease-in-out) infinite backwards; }
-.hint-b { animation-delay: 4s; } .hint-c { animation-delay: 8s; background: var(--color-accent); color: var(--color-accent-ink); }
+.hint-b { animation-delay: 4s; } .hint-c { animation-delay: 8s; }
 @keyframes hint { 0% { opacity: 0; transform: translateY(1.6cqw); } 5%, 28% { opacity: 1; transform: none; } 33%, 100% { opacity: 0; } }
 .hero-phone .ring--lit { animation: pulse 2.4s var(--ease-in-out) infinite, ring 12s var(--ease-in-out) infinite; }
 @keyframes ring { 0%, 58% { opacity: 0.18; } 68%, 96% { opacity: 1; } 100% { opacity: 0.18; } }
 .hint-solo { position: absolute; z-index: 4; top: 100cqw; left: 50%; transform: translateX(-50%); opacity: 1; animation: none; }
-.hint--ready { background: var(--color-accent); color: var(--color-accent-ink); }
 
 /* ---------- moments: pinned ---------- */
 .moments { position: relative; padding-block: var(--section-gap) var(--section-gap-s); }
@@ -166,12 +165,13 @@
   .hero-phone .ring--lit { opacity: 1; }
 }
 
-/* the real captured controls sit on the scene; only the hints and the ready ring are added */
-.ring-fx { position: absolute; z-index: 4; left: calc(50% - 12.9cqw); top: calc(88.7% - 12.9cqw); width: 25.8cqw; aspect-ratio: 1; border-radius: 50%; border: 0.9cqw solid var(--color-accent); opacity: 0.2; pointer-events: none; }
-.ring-lit { opacity: 1; box-shadow: 0 0 5cqw color-mix(in oklab, var(--color-accent) 60%, transparent); animation: pulse 2.4s var(--ease-in-out) infinite; }
-.ring-cycle { animation: pulse 2.4s var(--ease-in-out) infinite, ring 12s var(--ease-in-out) infinite; }
-.ring-dim { opacity: 0.12; }
-@media (prefers-reduced-motion: reduce) { .ring-cycle, .ring-lit { animation: none; opacity: 1; } }
+/* the real captured controls sit on the scene; only the hints and the ready ring are added.
+   In the product the ready ring is the shutter's own outer ring turning green and thicker, no glow. */
+.ring-fx { position: absolute; z-index: 4; left: calc(50% - 9.95cqw); top: calc(88.7% - 9.95cqw); width: 19.9cqw; aspect-ratio: 1; border-radius: 50%; border: 1.5cqw solid var(--signal-green); opacity: 0; pointer-events: none; transition: opacity 150ms var(--ease-in-out); }
+.ring-lit { opacity: 1; }
+.ring-cycle { animation: ring 12s var(--ease-in-out) infinite; }
+@keyframes ring { 0%, 60% { opacity: 0; } 62%, 96% { opacity: 1; } 98%, 100% { opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .ring-cycle, .ring-lit { animation: none; opacity: 1; } .ring-dim { opacity: 0; } }
 
 /* selection: a solid signal with dark ink, so selected text stays crisp on any surface */
 ::selection { background: var(--color-accent); color: var(--color-accent-ink); text-shadow: none; }

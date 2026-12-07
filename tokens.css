@@ -11,6 +11,7 @@
   --glow-warm: oklch(72% 0.12 62); --glow-dusk: oklch(34% 0.07 20); --night: oklch(10% 0.02 258);
   --ui-white: oklch(97% 0.006 85); --ui-black: oklch(8% 0.012 258); --chip-dark: oklch(24% 0.012 258); --accent-hi: oklch(91% 0.15 95);
   --scene-1: oklch(30% 0.05 40); --scene-2: oklch(55% 0.08 70); --scene-3: oklch(22% 0.03 100);
+  --signal-green: oklch(76% 0.2 150);
   --z-base: 1; --z-raised: 10; --z-dropdown: 100; --z-sticky: 200; --z-sticky-nav: 300; --z-modal: 400; --z-toast: 500; --z-tooltip: 600;
   --color-paper: oklch(13.2% 0.022 258); --color-paper-2: oklch(16.4% 0.022 258); --color-paper-3: oklch(20% 0.022 258);
   --color-ink: oklch(93.5% 0.012 85); --color-ink-2: oklch(84% 0.014 85); --color-muted: oklch(72% 0.02 255);
