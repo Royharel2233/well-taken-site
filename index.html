@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Well Taken. Hand it over.</title>
+<meta name="description" content="A camera that helps whoever holds your phone take the photo you’ll actually keep. It speaks only when something is off. Private by design.">
+<meta name="theme-color" content="#000000">
+<meta property="og:title" content="Well Taken. Hand it over.">
+<meta property="og:description" content="A camera that helps whoever holds your phone take the photo you’ll actually keep.">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="skip" href="#main" data-i18n="skip">Skip to content</a>
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top">Well Taken</a>
+    <nav class="nav-links" aria-label="Main">
+      <a class="hide-s" href="#how" data-i18n="nav.how">How it works</a>
+      <a class="hide-s" href="#private" data-i18n="nav.private">Privacy</a>
+      <button type="button" id="lang" aria-label="Switch language">עברית</button>
+      <a class="pill" href="support.html" data-i18n="nav.join">Join the test</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero" id="top">
+  <div class="wrap">
+    <div class="hero-copy">
+      <h1 data-i18n="h1">Hand it over.</h1>
+      <p class="lede" data-i18n="lede">Well Taken helps whoever holds your phone take the photo you’ll actually keep.</p>
+      <div class="actions">
+        <a class="pill" href="support.html" data-i18n="cta">Join the test</a>
+        <a class="pill quiet" href="#how" data-i18n="cta2">See how it works</a>
+      </div>
+    </div>
+    <div class="phone-stage" aria-hidden="true">
+      <div class="phone" id="heroPhone">
+        <div class="screen">
+          <div class="island"></div>
+          <div class="scene"><div class="hair"></div><div class="face"></div><div class="shoulders"></div></div>
+          <div class="ui">
+            <div class="topbar">
+              <svg class="ico" viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/><path d="M3 3l18 18"/></svg>
+              <span class="dual">Dual</span>
+              <svg class="ico" viewBox="0 0 24 24"><path d="M4 7h10M18 7h2M4 17h2M10 17h10"/><circle cx="16" cy="7" r="2"/><circle cx="8" cy="17" r="2"/></svg>
+            </div>
+            <div class="bar"><i></i></div>
+            <div class="sq"></div>
+            <div class="sqtext" data-i18n="ui.brighten">Tap her face to brighten</div>
+            <div class="level"></div>
+            <div class="hint"><span class="t"><span data-i18n="ui.stepback">Step back</span></span></div>
+            <div class="pose-chip"><span data-i18n="ui.free">Free</span><b>+</b></div>
+            <div class="controls"><div class="thumb"></div><div class="shutter"></div><div class="flip"><svg class="ico" viewBox="0 0 24 24"><path d="M4 8h3l1.5-2h7L17 8h3v11H4z"/><path d="M9 13a3 3 0 0 1 5-2M15 14a3 3 0 0 1-5 2"/></svg></div></div>
+          </div>
+          <div class="flash"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="how">
+  <div class="wrap">
+    <div class="head2 rv">
+      <h2 data-i18n="s2.h">It speaks only when something is off.</h2>
+      <p class="lede" data-i18n="s2.p">One short line says what. Fix it and the line goes away. Quiet means the shot is fine.</p>
+    </div>
+    <div class="states" aria-hidden="true">
+      <div class="state rv" style="--d:.05s"><div class="phone sm"><div class="screen"><div class="island"></div><div class="scene dim"><div class="hair"></div><div class="face"></div><div class="shoulders"></div></div><div class="ui"><div class="hint" style="bottom:22%"><span data-i18n="v.dark">face is dark</span></div><div class="sq" style="opacity:1"></div></div></div></div><p data-i18n="s2.a">It sees the light.</p></div>
+      <div class="state rv" style="--d:.15s"><div class="phone sm"><div class="screen"><div class="island"></div><div class="scene"><div class="hair"></div><div class="face"></div><div class="shoulders"></div></div><div class="ui"><div class="hint" style="bottom:22%"><span data-i18n="v.back">step back</span></div><div class="bar"><i style="height:90%"></i></div></div></div></div><p data-i18n="s2.b">It sees the distance.</p></div>
+      <div class="state rv" style="--d:.25s"><div class="phone sm"><div class="screen"><div class="island"></div><div class="scene"><div class="hair"></div><div class="face"></div><div class="shoulders"></div></div><div class="ui"><div class="hint" style="bottom:22%"><span data-i18n="v.still">hold still</span></div><div class="level" style="opacity:1;transform:rotate(-7deg)"></div></div></div></div><p data-i18n="s2.c">It sees the shake and the tilt.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="burst">
+  <div class="wrap burst">
+    <div class="burst-fig rv"><iframe src="hairline-burst-embed.html" title="Eight photographs in a tray; the one you point at stands up" loading="lazy"></iframe></div>
+    <div class="burst-copy rv" style="--d:.1s">
+      <h2 data-i18n="s3.h">One press. Eight photos. You pick.</h2>
+      <p class="lede" data-i18n="s3.p">You keep the one you love. Only that one is saved.</p>
+    </div>
+  </div>
+</section>
+
+<section class="private" id="private">
+  <div class="wrap">
+    <h2 class="rv" data-i18n="s4.h">Stays on your phone.</h2>
+    <p class="lede rv" style="--d:.08s;max-width:36ch" data-i18n="s4.p">Everything the camera sees is checked on your iPhone, in memory. Nothing is uploaded.</p>
+    <div class="facts">
+      <div class="fact rv" style="--d:.05s"><h3 data-i18n="f1.h">No account</h3><p data-i18n="f1.p">Open it and shoot.</p></div>
+      <div class="fact rv" style="--d:.15s"><h3 data-i18n="f2.h">No ads, no tracking</h3><p data-i18n="f2.p">No analytics, no third-party code.</p></div>
+      <div class="fact rv" style="--d:.25s"><h3 data-i18n="f3.h">Yours to delete</h3><p data-i18n="f3.p">One tap removes the app’s records. Your photos stay in your library.</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2 class="rv" data-i18n="s5.h">Built for the way you really shoot.</h2>
+    <div class="bento">
+      <div class="tile a rv"><div class="art" aria-hidden="true"><div class="pip"><i></i></div></div><div><h3 data-i18n="b1.h">Dual camera</h3><p data-i18n="b1.p">Both cameras at once. Photo or video. Tap the small window to swap.</p></div></div>
+      <div class="tile b rv" style="--d:.1s"><div class="art" aria-hidden="true"><div class="ghost"><svg viewBox="0 0 280 210"><rect class="ref" x="70" y="30" width="140" height="150" rx="22"/><rect class="live" x="70" y="30" width="140" height="150" rx="22"/></svg></div></div><div><h3 data-i18n="b2.h">Recreate a photo you love</h3><p data-i18n="b2.p">Pick a reference. The camera guides you back to the same frame.</p></div></div>
+      <div class="tile c rv"><div class="art rtl-demo" aria-hidden="true">
+        <div class="rtl-card" dir="ltr"><div class="row"><span>Show hints</span><span class="tog"></span></div><div class="row"><span>Ready ring</span><span class="tog"></span></div></div>
+        <div class="rtl-card" dir="rtl"><div class="row"><span>הצגת רמזים</span><span class="tog"></span></div><div class="row"><span>טבעת מוכנות</span><span class="tog"></span></div></div>
+      </div><div><h3 data-i18n="b3.h">English and Hebrew.</h3><p data-i18n="b3.p">it follows your iPhone’s language, and flips to right to left.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="end">
+  <div class="wrap">
+    <h2 class="rv" data-i18n="s6.h">Hand it over.</h2>
+    <p class="lede rv" style="--d:.08s;max-width:28ch" data-i18n="s6.p">Be in the next photo, not behind it.</p>
+    <a class="pill rv" style="--d:.16s" href="support.html" data-i18n="cta">Join the test</a>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <span>© 2026 Well Taken</span>
+    <nav aria-label="Legal"><a href="privacy.html" data-i18n="f.privacy">Privacy</a><a href="terms.html" data-i18n="f.terms">Terms</a><a href="support.html" data-i18n="f.support">Support</a></nav>
+  </div>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
