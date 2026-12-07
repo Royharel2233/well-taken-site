@@ -36,21 +36,21 @@
 .hero-text h1 { font-size: clamp(3.25rem, 7.4vw, 7rem); line-height: 0.98; max-width: 8ch; }
 .hero-text .lead { color: var(--color-muted); max-width: 30ch; }
 .hero-phone { grid-column: 8 / 13; margin: 0; display: flex; justify-content: center; }
-.hero-phone .phone { width: min(calc((100svh - 150px) * 0.4771), 100%); }
+.hero-phone .phone { width: min(calc((100svh - 150px) * 0.4701), 100%); }
 .hero-text > * { animation: rise 900ms var(--ease-out) backwards; }
 .hero-text > :nth-child(2) { animation-delay: 120ms; } .hero-text > :nth-child(3) { animation-delay: 220ms; }
 .hero-phone .phone { animation: rise 1100ms var(--ease-out) 160ms backwards; }
 @keyframes rise { from { opacity: 0; transform: translateY(16px); } }
 
 /* ---------- the phone: one product, built at full fidelity ---------- */
-.phone { position: relative; aspect-ratio: 1 / 2.096; padding: 3.3%; border-radius: 14% / 6.4%; background: var(--ui-black); box-shadow: inset 0 0 0 1px color-mix(in oklab, var(--metal-hi) 80%, transparent), inset 0 0 0 3px var(--metal-lo), var(--shadow-panel); }
-.screen { position: relative; width: 100%; aspect-ratio: 1206 / 2622; border-radius: 11% / 5.1%; overflow: hidden; background: var(--ui-black); container-type: inline-size; isolation: isolate; }
+.phone { position: relative; aspect-ratio: 1 / 2.127; padding: 2%; border-radius: 15% / 7.1%; background: var(--ui-black); box-shadow: inset 0 0 0 1px color-mix(in oklab, var(--metal-hi) 80%, transparent), inset 0 0 0 2px var(--metal-lo), var(--shadow-panel); }
+.screen { position: relative; width: 100%; aspect-ratio: 800 / 1739; border-radius: 13.6% / 6.3%; overflow: hidden; background: var(--ui-black); container-type: inline-size; isolation: isolate; }
 .screen::before { content: ""; position: absolute; z-index: 6; top: 2.6cqw; left: 50%; width: 31cqw; height: 9.2cqw; transform: translateX(-50%); border-radius: 999px; background: var(--ui-black); }
 .scene { position: absolute; inset: 0; background: linear-gradient(180deg, var(--scene-1), var(--scene-2) 55%, var(--scene-3)); }
 .scene > img { object-position: 50% 22%; }
 .scene::after { content: ""; position: absolute; inset: 0; z-index: 2; background: linear-gradient(color-mix(in oklab, var(--ui-black) 50%, transparent), transparent 26%, transparent 62%, color-mix(in oklab, var(--ui-black) 70%, transparent)); }
-.screen .real { position: absolute; z-index: 3; inset: 0; width: 100%; height: 100%; object-fit: cover; mix-blend-mode: screen; }
-.scene--dim > img { filter: brightness(0.3) saturate(0.8); }
+.screen .real { position: absolute; z-index: 3; inset: 0; width: 100%; height: 100%; object-fit: fill; }
+.scene > img { filter: none; }
 
 .ui { position: absolute; z-index: 4; left: 6.5cqw; right: 6.5cqw; display: flex; align-items: center; justify-content: space-between; color: var(--ui-white); }
 .ui-top { top: 17.5cqw; }
@@ -86,7 +86,7 @@
 .moments h2 { max-width: 16ch; font-size: var(--text-section); margin-bottom: var(--space-2xl); }
 .pin { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); column-gap: var(--space-2xl); align-items: start; }
 .pin-phone { position: sticky; top: 88px; display: flex; justify-content: flex-end; }
-.pin-phone .phone { width: min(100%, calc((100svh - 150px) * 0.4771), 21rem); }
+.pin-phone .phone { width: min(100%, calc((100svh - 150px) * 0.4701), 21rem); }
 .state { position: absolute; inset: 0; opacity: 0; transition: opacity var(--dur-long) var(--ease-in-out); }
 .state.is-on { opacity: 1; z-index: 1; }
 .panels { list-style: none; margin: 0; padding: 0; }
