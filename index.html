@@ -1,132 +1,166 @@
 <!doctype html>
-<html lang="en" dir="ltr">
+<html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Well Taken. Hand it over.</title>
-<meta name="description" content="A camera that helps whoever holds your phone take the photo you’ll actually keep. It speaks only when something is off. Private by design.">
-<meta name="theme-color" content="#000000">
-<meta property="og:title" content="Well Taken. Hand it over.">
-<meta property="og:description" content="A camera that helps whoever holds your phone take the photo you’ll actually keep.">
+<meta name="description" content="Well Taken is an iPhone camera that coaches whoever holds the phone, so the photo you keep is the one you wanted. Analysis stays on your iPhone.">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0a0c14">
 <link rel="stylesheet" href="style.css">
-<script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
-<a class="skip" href="#main" data-i18n="skip">Skip to content</a>
+
 <header class="nav">
-  <div class="wrap">
-    <a class="brand" href="#top">Well Taken</a>
-    <nav class="nav-links" aria-label="Main">
-      <a class="hide-s" href="#how" data-i18n="nav.how">How it works</a>
-      <a class="hide-s" href="#private" data-i18n="nav.private">Privacy</a>
-      <button type="button" id="lang" aria-label="Switch language">עברית</button>
-      <a class="pill" href="support.html" data-i18n="nav.join">Join the test</a>
-    </nav>
+  <div class="container nav-in">
+    <a class="brand" href="./" aria-label="Well Taken, home">Well Taken</a>
+    <a class="btn btn--primary btn--sm" href="mailto:hello@welltaken.app?subject=Well%20Taken%20test%20invite">Join the test</a>
   </div>
 </header>
 
-<main id="main">
+<main>
+
+<!-- 1. Hero: the product at work -->
 <section class="hero" id="top">
-  <div class="wrap">
-    <div class="hero-copy">
-      <h1 data-i18n="h1">Hand it over.</h1>
-      <p class="lede" data-i18n="lede">Well Taken helps whoever holds your phone take the photo you’ll actually keep.</p>
+  <div class="night" aria-hidden="true"></div>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="container hero-grid">
+    <div class="hero-text">
+      <h1>Hand it over.</h1>
+      <p class="lead">It coaches whoever holds your phone to take the photo you’ll keep.</p>
       <div class="actions">
-        <a class="pill" href="support.html" data-i18n="cta">Join the test</a>
-        <a class="pill quiet" href="#how" data-i18n="cta2">See how it works</a>
+        <a class="btn btn--primary" href="mailto:hello@welltaken.app?subject=Well%20Taken%20test%20invite">Join the test</a>
       </div>
     </div>
-    <div class="phone-stage" aria-hidden="true">
-      <div class="phone" id="heroPhone">
+
+    <figure class="hero-phone">
+      <div class="phone" role="img" aria-label="The Well Taken camera. A hint reads: Hold still. The ready ring around the shutter is lit.">
         <div class="screen">
-          <div class="island"></div>
-          <div class="scene"><div class="hair"></div><div class="face"></div><div class="shoulders"></div></div>
-          <div class="ui">
-            <div class="topbar">
-              <svg class="ico" viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/><path d="M3 3l18 18"/></svg>
-              <span class="dual">Dual</span>
-              <svg class="ico" viewBox="0 0 24 24"><path d="M4 7h10M18 7h2M4 17h2M10 17h10"/><circle cx="16" cy="7" r="2"/><circle cx="8" cy="17" r="2"/></svg>
-            </div>
-            <div class="bar"><i></i></div>
-            <div class="sq"></div>
-            <div class="sqtext" data-i18n="ui.brighten">Tap her face to brighten</div>
-            <div class="level"></div>
-            <div class="hint"><span class="t"><span data-i18n="ui.stepback">Step back</span></span></div>
-            <div class="pose-chip"><span data-i18n="ui.free">Free</span><b>+</b></div>
-            <div class="controls"><div class="thumb"></div><div class="shutter"></div><div class="flip"><svg class="ico" viewBox="0 0 24 24"><path d="M4 8h3l1.5-2h7L17 8h3v11H4z"/><path d="M9 13a3 3 0 0 1 5-2M15 14a3 3 0 0 1-5 2"/></svg></div></div>
+          <div class="scene" data-slot="hero" data-alt="">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Mother_holding_child_while_walking_through_a_field_during_golden_hour_undefined.jpg/960px-Mother_holding_child_while_walking_through_a_field_during_golden_hour_undefined.jpg" alt="" width="960" height="1443" fetchpriority="high">
           </div>
-          <div class="flash"></div>
+          <div class="ui ui-top">
+            <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 5 13h6l-1 9 8-11h-6z"/><path d="M3 3l18 18"/></svg>
+            <span class="pill">Dual</span>
+            <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h2M10 17h10"/><circle cx="16" cy="7" r="2"/><circle cx="8" cy="17" r="2"/></svg>
+          </div>
+          <div class="hint-stack" aria-hidden="true">
+            <span class="hint hint-a">Hold still</span>
+            <span class="hint hint-b">Eyes closed</span>
+            <span class="hint hint-c">Good moment</span>
+          </div>
+          <div class="level" aria-hidden="true"></div>
+          <div class="ui ui-bottom">
+            <div class="chips"><span class="chip">Free</span><span class="chip chip--plus">+</span></div>
+            <div class="shutter-row">
+              <span class="thumb"></span>
+              <span class="shutter"><span class="ring"></span></span>
+              <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h3l1.5-2h7L17 8h3v11H4z"/><path d="M9 13a3 3 0 0 1 5-2M15 14a3 3 0 0 1-5 2"/></svg>
+            </div>
+          </div>
         </div>
       </div>
+    </figure>
+  </div>
+</section>
+
+<!-- 2. Named moments, pinned -->
+<section class="moments" id="moments" aria-labelledby="moments-h">
+  <div class="container">
+    <h2 id="moments-h">It speaks only when something is off.</h2>
+    <div class="pin">
+      <div class="pin-phone" aria-hidden="true">
+        <div class="phone">
+          <div class="screen">
+            <div class="state is-on" data-state="1">
+              <div class="scene" data-slot="s1"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Mother_holding_child_while_walking_through_a_field_during_golden_hour_undefined.jpg/960px-Mother_holding_child_while_walking_through_a_field_during_golden_hour_undefined.jpg" alt="" width="960" height="1443" loading="lazy"></div>
+              <span class="hint hint--on hint-solo">Eyes closed</span>
+              <div class="ui ui-bottom"><div class="shutter-row"><span class="thumb"></span><span class="shutter"><span class="ring ring--off"></span></span><span class="ic-gap"></span></div></div>
+            </div>
+            <div class="state" data-state="2">
+              <div class="scene" data-slot="s2"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Mother_holding_child_while_walking_through_a_field_during_golden_hour_undefined.jpg/960px-Mother_holding_child_while_walking_through_a_field_during_golden_hour_undefined.jpg" alt="" width="960" height="1443" loading="lazy"></div>
+              <span class="hint hint--on hint-solo hint--ready">Good moment</span>
+              <div class="ui ui-bottom"><div class="shutter-row"><span class="thumb"></span><span class="shutter"><span class="ring ring--lit"></span></span><span class="ic-gap"></span></div></div>
+            </div>
+            <div class="state" data-state="3">
+              <div class="scene scene--dim" data-slot="x"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Mother_holding_child_while_walking_through_a_field_during_golden_hour_undefined.jpg/960px-Mother_holding_child_while_walking_through_a_field_during_golden_hour_undefined.jpg" alt="" width="960" height="1443" loading="lazy" style="object-position:30% 30%"></div><img class="real" src="img/app-shot.jpg" alt="" width="700" height="1522" loading="lazy">
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <ol class="panels">
+        <li class="panel" data-for="1">
+          <h3>Eyes closed.</h3>
+          <p>One short line says what is off. Fix it and the line goes away. Quiet means the shot is fine.</p>
+        </li>
+        <li class="panel" data-for="2">
+          <h3>The good moment.</h3>
+          <p>A ring lights when the face, the light and the stillness line up. With auto capture on, the shutter fires for you.</p>
+        </li>
+        <li class="panel" data-for="3">
+          <h3>Yours to tune.</h3>
+          <p>Auto capture, thirds or centred, hints on or off. The camera does what you decide, and nothing else.</p>
+        </li>
+      </ol>
     </div>
   </div>
 </section>
 
-<section id="how">
-  <div class="wrap">
-    <div class="head2 rv">
-      <h2 data-i18n="s2.h">It speaks only when something is off.</h2>
-      <p class="lede" data-i18n="s2.p">One short line says what. Fix it and the line goes away. Quiet means the shot is fine.</p>
+<!-- 3. Privacy as a statement and rows -->
+<section class="private" id="private" aria-labelledby="private-h">
+  <div class="container">
+    <h2 id="private-h" class="statement">Your photos stay on your iPhone.</h2>
+    <ul class="rows">
+      <li><h3>The camera</h3><p>Frames are checked in memory on your phone. They are not stored and they are not sent.</p></li>
+      <li><h3>Your library</h3><p>The app can add photos and videos. It cannot browse the ones you already have.</p></li>
+      <li><h3>Faces</h3><p>It finds where a face is and how it is lit. It never works out who it is.</p></li>
+      <li><h3>Test builds</h3><p>Testers can choose to send camera measurements. Never a photo, and only after tapping Allow. <a href="privacy.html">Read the policy</a></p></li>
+    </ul>
+  </div>
+</section>
+
+<!-- 4. Poses and settings, real screens -->
+<section class="screens" aria-labelledby="screens-h">
+  <div class="container screens-grid">
+    <div class="screens-text">
+      <h2 id="screens-h">Recreate a photo you love.</h2>
+      <p class="lead">Add a few reference photos, then choose a pose above the shutter. The camera guides the framing toward it.</p>
     </div>
-    <div class="states" aria-hidden="true">
-      <div class="state rv" style="--d:.05s"><div class="phone sm"><div class="screen"><div class="island"></div><div class="scene dim"><div class="hair"></div><div class="face"></div><div class="shoulders"></div></div><div class="ui"><div class="hint" style="bottom:22%"><span data-i18n="v.dark">face is dark</span></div><div class="sq" style="opacity:1"></div></div></div></div><p data-i18n="s2.a">It sees the light.</p></div>
-      <div class="state rv" style="--d:.15s"><div class="phone sm"><div class="screen"><div class="island"></div><div class="scene"><div class="hair"></div><div class="face"></div><div class="shoulders"></div></div><div class="ui"><div class="hint" style="bottom:22%"><span data-i18n="v.back">step back</span></div><div class="bar"><i style="height:90%"></i></div></div></div></div><p data-i18n="s2.b">It sees the distance.</p></div>
-      <div class="state rv" style="--d:.25s"><div class="phone sm"><div class="screen"><div class="island"></div><div class="scene"><div class="hair"></div><div class="face"></div><div class="shoulders"></div></div><div class="ui"><div class="hint" style="bottom:22%"><span data-i18n="v.still">hold still</span></div><div class="level" style="opacity:1;transform:rotate(-7deg)"></div></div></div></div><p data-i18n="s2.c">It sees the shake and the tilt.</p></div>
+    <div class="screens-art">
+      <div class="phone phone--a"><div class="screen"><div class="scene scene--dim" data-slot="x"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Mother_holding_child_while_walking_through_a_field_during_golden_hour_undefined.jpg/960px-Mother_holding_child_while_walking_through_a_field_during_golden_hour_undefined.jpg" alt="" width="960" height="1443" loading="lazy" style="object-position:70% 40%"></div><img class="real" src="img/app-poses.jpg" alt="The Poses panel in Well Taken: Recreate a photo you love, with a New pose button." width="700" height="1522" loading="lazy"></div></div>
+      <div class="phone phone--b"><div class="screen"><div class="scene scene--dim" data-slot="x"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Mother_holding_child_while_walking_through_a_field_during_golden_hour_undefined.jpg/960px-Mother_holding_child_while_walking_through_a_field_during_golden_hour_undefined.jpg" alt="" width="960" height="1443" loading="lazy" style="object-position:50% 36%"></div><img class="real" src="img/app-settings.jpg" alt="The Settings panel in Well Taken: Show hints and Ready ring switched on." width="700" height="1522" loading="lazy"></div></div>
     </div>
   </div>
 </section>
 
-<section id="burst">
-  <div class="wrap burst">
-    <div class="burst-fig rv"><iframe src="hairline-burst-embed.html" title="Eight photographs in a tray; the one you point at stands up" loading="lazy"></iframe></div>
-    <div class="burst-copy rv" style="--d:.1s">
-      <h2 data-i18n="s3.h">One press. Eight photos. You pick.</h2>
-      <p class="lede" data-i18n="s3.p">You keep the one you love. Only that one is saved.</p>
+<!-- 5. Close -->
+<section class="close" id="join" aria-labelledby="join-h">
+  <div class="night night--low" aria-hidden="true"></div>
+  <div class="container close-in">
+    <h2 id="join-h">Join the test.</h2>
+    <p class="lead">Well Taken is in private testing. Ask for an invite and try it on your own shoots.</p>
+    <div class="actions">
+      <a class="btn btn--primary" href="mailto:hello@welltaken.app?subject=Well%20Taken%20test%20invite">Ask for an invite</a>
+      <span class="note">Made for iPhone.</span>
     </div>
   </div>
 </section>
 
-<section class="private" id="private">
-  <div class="wrap">
-    <h2 class="rv" data-i18n="s4.h">Stays on your phone.</h2>
-    <p class="lede rv" style="--d:.08s;max-width:36ch" data-i18n="s4.p">Everything the camera sees is checked on your iPhone, in memory. Nothing is uploaded.</p>
-    <div class="facts">
-      <div class="fact rv" style="--d:.05s"><h3 data-i18n="f1.h">No account</h3><p data-i18n="f1.p">Open it and shoot.</p></div>
-      <div class="fact rv" style="--d:.15s"><h3 data-i18n="f2.h">No ads, no tracking</h3><p data-i18n="f2.p">No analytics, no third-party code.</p></div>
-      <div class="fact rv" style="--d:.25s"><h3 data-i18n="f3.h">Yours to delete</h3><p data-i18n="f3.p">One tap removes the app’s records. Your photos stay in your library.</p></div>
-    </div>
-  </div>
-</section>
-
-<section>
-  <div class="wrap">
-    <h2 class="rv" data-i18n="s5.h">Built for the way you really shoot.</h2>
-    <div class="bento">
-      <div class="tile a rv"><div class="art" aria-hidden="true"><div class="pip"><i></i></div></div><div><h3 data-i18n="b1.h">Dual camera</h3><p data-i18n="b1.p">Both cameras at once. Photo or video. Tap the small window to swap.</p></div></div>
-      <div class="tile b rv" style="--d:.1s"><div class="art" aria-hidden="true"><div class="ghost"><svg viewBox="0 0 280 210"><rect class="ref" x="70" y="30" width="140" height="150" rx="22"/><rect class="live" x="70" y="30" width="140" height="150" rx="22"/></svg></div></div><div><h3 data-i18n="b2.h">Recreate a photo you love</h3><p data-i18n="b2.p">Pick a reference. The camera guides you back to the same frame.</p></div></div>
-      <div class="tile c rv"><div class="art rtl-demo" aria-hidden="true">
-        <div class="rtl-card" dir="ltr"><div class="row"><span>Show hints</span><span class="tog"></span></div><div class="row"><span>Ready ring</span><span class="tog"></span></div></div>
-        <div class="rtl-card" dir="rtl"><div class="row"><span>הצגת רמזים</span><span class="tog"></span></div><div class="row"><span>טבעת מוכנות</span><span class="tog"></span></div></div>
-      </div><div><h3 data-i18n="b3.h">English and Hebrew.</h3><p data-i18n="b3.p">it follows your iPhone’s language, and flips to right to left.</p></div></div>
-    </div>
-  </div>
-</section>
-
-<section class="end">
-  <div class="wrap">
-    <h2 class="rv" data-i18n="s6.h">Hand it over.</h2>
-    <p class="lede rv" style="--d:.08s;max-width:28ch" data-i18n="s6.p">Be in the next photo, not behind it.</p>
-    <a class="pill rv" style="--d:.16s" href="support.html" data-i18n="cta">Join the test</a>
-  </div>
-</section>
 </main>
 
 <footer class="foot">
-  <div class="wrap">
-    <span>© 2026 Well Taken</span>
-    <nav aria-label="Legal"><a href="privacy.html" data-i18n="f.privacy">Privacy</a><a href="terms.html" data-i18n="f.terms">Terms</a><a href="support.html" data-i18n="f.support">Support</a></nav>
+  <div class="container foot-in">
+    <a class="brand" href="./">Well Taken</a>
+    <nav aria-label="Footer">
+      <a href="privacy.html">Privacy</a>
+      <a href="terms.html">Terms</a>
+      <a href="support.html">Support</a>
+    </nav>
+    <p class="fine">© 2026 Well Taken. Scene shown in the demo camera: Shixart1985, <a href="https://commons.wikimedia.org/wiki/File:Mother_holding_child_while_walking_through_a_field_during_golden_hour_undefined.jpg">CC BY 2.0, Wikimedia Commons</a>.</p>
   </div>
 </footer>
-<script src="app.js"></script>
+
+<script src="app.js" defer></script>
 </body>
 </html>
