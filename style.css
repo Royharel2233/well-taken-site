@@ -43,8 +43,8 @@
 @keyframes rise { from { opacity: 0; transform: translateY(16px); } }
 
 /* ---------- the phone: one product, built at full fidelity ---------- */
-.phone { position: relative; aspect-ratio: 1 / 2.127; padding: 2%; border-radius: 15% / 7.1%; background: var(--ui-black); box-shadow: inset 0 0 0 1px color-mix(in oklab, var(--metal-hi) 80%, transparent), inset 0 0 0 2px var(--metal-lo), var(--shadow-panel); }
-.screen { position: relative; width: 100%; aspect-ratio: 800 / 1739; border-radius: 13.6% / 6.3%; overflow: hidden; background: var(--ui-black); container-type: inline-size; isolation: isolate; }
+.phone { position: relative; aspect-ratio: 1 / 2.127; border-radius: 15% / 7.1%; background: var(--ui-black); box-shadow: inset 0 0 0 1px color-mix(in oklab, var(--metal-hi) 80%, transparent), inset 0 0 0 2px var(--metal-lo), var(--shadow-panel); }
+.screen { position: absolute; inset: 0.94% 2%; border-radius: 13.6% / 6.3%; overflow: hidden; background: var(--ui-black); container-type: inline-size; isolation: isolate; }
 .screen::before { content: ""; position: absolute; z-index: 6; top: 2.6cqw; left: 50%; width: 31cqw; height: 9.2cqw; transform: translateX(-50%); border-radius: 999px; background: var(--ui-black); }
 .scene { position: absolute; inset: 0; background: linear-gradient(180deg, var(--scene-1), var(--scene-2) 55%, var(--scene-3)); }
 .scene > img { object-position: 50% 22%; }
