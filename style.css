@@ -172,3 +172,7 @@
 .ring-cycle { animation: pulse 2.4s var(--ease-in-out) infinite, ring 12s var(--ease-in-out) infinite; }
 .ring-dim { opacity: 0.12; }
 @media (prefers-reduced-motion: reduce) { .ring-cycle, .ring-lit { animation: none; opacity: 1; } }
+
+/* selection: a solid signal with dark ink, so selected text stays crisp on any surface */
+::selection { background: var(--color-accent); color: var(--color-accent-ink); text-shadow: none; }
+.btn--primary::selection, .btn--primary *::selection { background: var(--color-accent-ink); color: var(--color-accent); }
